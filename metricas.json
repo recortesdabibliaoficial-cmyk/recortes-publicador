@@ -6241,13 +6241,17 @@
   "lido_em": "2026-11-30T14:31:53.258178+00:00"
  },
  "ora-story-noite-2026-11-29": {
-  "reach": 0,
-  "views": 6,
+  "reach": 5,
+  "views": 10,
   "replies": 0,
   "shares": 0,
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-11-30T20:40:46.351097+00:00"
+  "nav": {
+   "swipe_forward": 3,
+   "tap_forward": 3
+  },
+  "lido_em": "2026-11-30T22:45:44.853086+00:00"
  }
 }
