@@ -141881,15 +141881,15 @@
    },
    "htexto14-2026-10-24": {
     "reach": 3961,
-    "views": 9699,
-    "likes": 259,
+    "views": 9716,
+    "likes": 260,
     "comments": 50,
     "saved": 16,
     "shares": 3,
-    "total_interactions": 333,
-    "ig_reels_avg_watch_time": 23409,
-    "reels_skip_rate": 37.9,
-    "ig_reels_video_view_total_time": 98344864
+    "total_interactions": 334,
+    "ig_reels_avg_watch_time": 23405,
+    "reels_skip_rate": 37.8,
+    "ig_reels_video_view_total_time": 98492233
    },
    "vmsg2026-10-24": {
     "reach": 137,
@@ -142954,7 +142954,7 @@
    },
    "lc2-2026-11-01-20": {
     "reach": 7,
-    "views": 18,
+    "views": 19,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -143227,16 +143227,16 @@
     }
    },
    "lh-2026-11-01-1000": {
-    "reach": 5626,
-    "views": 14554,
+    "reach": 5627,
+    "views": 14564,
     "likes": 137,
     "comments": 5,
     "saved": 15,
     "shares": 6,
     "total_interactions": 182,
-    "ig_reels_avg_watch_time": 21898,
-    "reels_skip_rate": 28.3,
-    "ig_reels_video_view_total_time": 140851901
+    "ig_reels_avg_watch_time": 21903,
+    "reels_skip_rate": 28.2,
+    "ig_reels_video_view_total_time": 140971514
    },
    "lc2-2026-11-04-20": {
     "reach": 4,
@@ -145012,6 +145012,170 @@
     }
    }
   },
-  "em": "2026-12-03T11:35-03:00"
+  "em": "2026-12-03T23:31-03:00",
+  "conta": {
+   "reach": 11,
+   "views": 17,
+   "accounts_engaged": 1,
+   "total_interactions": 1,
+   "profile_views": 0,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 0,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {
+    "NON_FOLLOWER": 11
+   },
+   "views:follow_type": {
+    "NON_FOLLOWER": 17
+   },
+   "views:media_product_type": {
+    "REEL": 16,
+    "CAROUSEL_CONTAINER": 1
+   },
+   "total_interactions:media_product_type": {
+    "REEL": 1
+   },
+   "likes:media_product_type": {
+    "REEL": 1
+   },
+   "saves:media_product_type": {},
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {
+    "REEL": 11
+   },
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 22,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 17,
+    "65+": 54
+   },
+   "follower_demographics:gender": {
+    "F": 74,
+    "M": 36,
+    "U": 43
+   },
+   "follower_demographics:city": {
+    "Claver, Caraga": 1,
+    "São Paulo, São Paulo (state)": 8,
+    "Barra Velha, Santa Catarina": 1,
+    "São Luís, Maranhão": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 11,
+    "São José dos Campos, São Paulo (state)": 1,
+    "Juazeiro do Norte, Ceará": 1,
+    "Maranguape, Ceará": 1,
+    "São João do Paraíso, Maranhão": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Santo Antônio do Monte, Minas Gerais": 1,
+    "Maceió, Alagoas": 2,
+    "Maracanaú, Ceará": 2,
+    "Vila Velha, Espírito Santo": 2,
+    "Duque de Caxias, Rio de Janeiro (state)": 2,
+    "Lorena, São Paulo (state)": 1,
+    "Recife, Pernambuco": 1,
+    "Guará, Federal District": 1,
+    "São Luís de Montes Belos, Goiás": 1,
+    "Serranópolis, Goiás": 1,
+    "Taguaí, São Paulo (state)": 1,
+    "Guarulhos, São Paulo (state)": 1,
+    "Remígio, Paraíba": 1,
+    "Betim, Minas Gerais": 2,
+    "Paracatu, Minas Gerais": 1,
+    "Salvador, Bahia": 5,
+    "Divino, Minas Gerais": 2,
+    "Fortaleza, Ceará": 4,
+    "Manaus, Amazonas": 1,
+    "Lavras, Minas Gerais": 1,
+    "Cambé, Paraná": 1,
+    "Itamarandiba, Minas Gerais": 1,
+    "Vera Mendes, Piauí": 1,
+    "Lagoa Seca, Paraíba": 1,
+    "Ibirité, Minas Gerais": 1,
+    "Viamão, Rio Grande do Sul": 1,
+    "Santa Mariana, Paraná": 1,
+    "Belo Horizonte, Minas Gerais": 4,
+    "São José do Rio Prêto, São Paulo (state)": 1,
+    "Tucano, Bahia": 1,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 1,
+    "Belém, Pará": 1,
+    "Barreiras, Bahia": 1,
+    "Campinas, São Paulo (state)": 2,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   },
+   "engaged_audience_demographics:age": {
+    "13-17": 1,
+    "18-24": 16,
+    "25-34": 48,
+    "35-44": 43,
+    "45-54": 67,
+    "55-64": 57,
+    "65+": 131
+   },
+   "engaged_audience_demographics:gender": {
+    "F": 183,
+    "M": 73,
+    "U": 107
+   },
+   "engaged_audience_demographics:city": {
+    "Ribeirão Prêto, São Paulo (state)": 3,
+    "São Paulo, São Paulo (state)": 16,
+    "Boa Vista, Roraima": 2,
+    "São Luís, Maranhão": 2,
+    "Nossa Senhora do Socorro, Sergipe": 2,
+    "Rio de Janeiro, Rio de Janeiro (state)": 10,
+    "São José dos Campos, São Paulo (state)": 2,
+    "Americana, São Paulo (state)": 2,
+    "Osasco, São Paulo (state)": 4,
+    "Muriaé, Minas Gerais": 2,
+    "Maceió, Alagoas": 3,
+    "Praia Grande, São Paulo (state)": 2,
+    "Porto Alegre, Rio Grande do Sul": 3,
+    "Vila Velha, Espírito Santo": 4,
+    "Campo Grande, Mato Grosso do Sul": 2,
+    "Duque de Caxias, Rio de Janeiro (state)": 2,
+    "Parnamirim, Rio Grande do Norte": 2,
+    "Ceilândia, Federal District": 2,
+    "Uberaba, Minas Gerais": 2,
+    "João Pessoa, Paraíba": 7,
+    "Teresina, Piauí": 7,
+    "Limeira, São Paulo (state)": 2,
+    "Recife, Pernambuco": 5,
+    "Caruaru, Pernambuco": 2,
+    "Guará, Federal District": 2,
+    "Guarujá, São Paulo (state)": 2,
+    "Guarulhos, São Paulo (state)": 2,
+    "Santos, São Paulo (state)": 2,
+    "São Bernardo do Campo, São Paulo (state)": 3,
+    "Natal, Rio Grande do Norte": 3,
+    "Salvador, Bahia": 5,
+    "São Pedro da Aldeia, Rio de Janeiro (state)": 2,
+    "Goiânia, Goiás": 4,
+    "Fortaleza, Ceará": 7,
+    "Manaus, Amazonas": 2,
+    "Nova Iguaçu, Rio de Janeiro (state)": 3,
+    "Itajuípe, Bahia": 2,
+    "Florianópolis, Santa Catarina": 2,
+    "Campina Grande, Paraíba": 3,
+    "Caucaia, Ceará": 2,
+    "Cuiabá, Mato Grosso": 2,
+    "Diadema, São Paulo (state)": 2,
+    "Belo Horizonte, Minas Gerais": 5,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 3,
+    "Belém, Pará": 3
+   }
+  },
+  "online": {}
  }
 }
