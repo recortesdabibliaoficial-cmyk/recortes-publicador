@@ -163945,15 +163945,15 @@
    },
    "htexto01-2026-10-21": {
     "reach": 1119,
-    "views": 2313,
+    "views": 2314,
     "likes": 67,
     "comments": 2,
     "saved": 5,
     "shares": 2,
     "total_interactions": 80,
-    "ig_reels_avg_watch_time": 17161,
+    "ig_reels_avg_watch_time": 17148,
     "reels_skip_rate": 51.8,
-    "ig_reels_video_view_total_time": 20679825
+    "ig_reels_video_view_total_time": 20680748
    },
    "ora-story-noite-2026-10-21": {
     "reach": 11,
@@ -164344,16 +164344,16 @@
     "profile_visits": 0
    },
    "htexto14-2026-10-24": {
-    "reach": 4017,
-    "views": 9782,
+    "reach": 4032,
+    "views": 9789,
     "likes": 261,
     "comments": 50,
     "saved": 16,
     "shares": 3,
     "total_interactions": 335,
-    "ig_reels_avg_watch_time": 23400,
-    "reels_skip_rate": 37.8,
-    "ig_reels_video_view_total_time": 99079806
+    "ig_reels_avg_watch_time": 23382,
+    "reels_skip_rate": 37.9,
+    "ig_reels_video_view_total_time": 99118218
    },
    "vmsg2026-10-24": {
     "reach": 137,
@@ -165692,15 +165692,15 @@
    },
    "lh-2026-11-01-1000": {
     "reach": 5670,
-    "views": 14636,
+    "views": 14643,
     "likes": 137,
     "comments": 5,
     "saved": 15,
     "shares": 6,
     "total_interactions": 182,
-    "ig_reels_avg_watch_time": 21920,
+    "ig_reels_avg_watch_time": 21922,
     "reels_skip_rate": 28.2,
-    "ig_reels_video_view_total_time": 141671481
+    "ig_reels_video_view_total_time": 141731639
    },
    "lc2-2026-11-04-20": {
     "reach": 4,
@@ -167476,6 +167476,165 @@
     }
    }
   },
-  "em": "2026-12-08T11:31-03:00"
+  "em": "2026-12-08T23:30-03:00",
+  "conta": {
+   "reach": 8,
+   "views": 12,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "profile_views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 0,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {
+    "NON_FOLLOWER": 8
+   },
+   "views:follow_type": {
+    "NON_FOLLOWER": 12
+   },
+   "views:media_product_type": {
+    "REEL": 12
+   },
+   "total_interactions:media_product_type": {},
+   "likes:media_product_type": {},
+   "saves:media_product_type": {},
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {
+    "REEL": 8
+   },
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 21,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 17,
+    "65+": 54
+   },
+   "follower_demographics:gender": {
+    "F": 75,
+    "M": 36,
+    "U": 41
+   },
+   "follower_demographics:city": {
+    "São Paulo, São Paulo (state)": 8,
+    "Alagoinhas, Bahia": 1,
+    "Rajadinha, Federal District": 1,
+    "São Luís, Maranhão": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 11,
+    "Ivoti, Rio Grande do Sul": 1,
+    "Jundiaí, São Paulo (state)": 1,
+    "Itabirito, Minas Gerais": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Maceió, Alagoas": 2,
+    "Maricá, Rio de Janeiro (state)": 1,
+    "Maracanaú, Ceará": 2,
+    "Porto Alegre, Rio Grande do Sul": 1,
+    "Vila Velha, Espírito Santo": 2,
+    "Duque de Caxias, Rio de Janeiro (state)": 2,
+    "Uberaba, Minas Gerais": 1,
+    "Teresina, Piauí": 1,
+    "Maués, Amazonas": 1,
+    "Recife, Pernambuco": 1,
+    "Valinhos, São Paulo (state)": 1,
+    "Sorocaba, São Paulo (state)": 1,
+    "Sobradinho, Federal District": 1,
+    "Remígio, Paraíba": 1,
+    "Natal, Rio Grande do Norte": 1,
+    "Betim, Minas Gerais": 2,
+    "Salvador, Bahia": 5,
+    "São Sebastião da Grama, São Paulo (state)": 1,
+    "Osvaldo Cruz, São Paulo (state)": 1,
+    "Goiânia, Goiás": 1,
+    "Divino, Minas Gerais": 2,
+    "Fortaleza, Ceará": 4,
+    "Nova Iguaçu, Rio de Janeiro (state)": 1,
+    "Canaã, Ceará": 1,
+    "Vera Mendes, Piauí": 1,
+    "Ibirité, Minas Gerais": 1,
+    "Sobral, Ceará": 1,
+    "Viamão, Rio Grande do Sul": 1,
+    "Belo Horizonte, Minas Gerais": 5,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 1,
+    "Curitiba, Paraná": 1,
+    "Campinas, São Paulo (state)": 1,
+    "Cocal do Sul, Santa Catarina": 1,
+    "Sumaré, São Paulo (state)": 1,
+    "Simão Dias, Sergipe": 1,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   },
+   "engaged_audience_demographics:age": {
+    "13-17": 0,
+    "18-24": 7,
+    "25-34": 36,
+    "35-44": 30,
+    "45-54": 45,
+    "55-64": 28,
+    "65+": 99
+   },
+   "engaged_audience_demographics:gender": {
+    "F": 122,
+    "M": 47,
+    "U": 76
+   },
+   "engaged_audience_demographics:city": {
+    "Ribeirão Prêto, São Paulo (state)": 2,
+    "São Paulo, São Paulo (state)": 12,
+    "Barra Velha, Santa Catarina": 1,
+    "Muqui, Espírito Santo": 1,
+    "Nossa Senhora do Socorro, Sergipe": 2,
+    "Barra do Sirinhaém, Pernambuco": 1,
+    "Rio de Janeiro, Rio de Janeiro (state)": 6,
+    "São José dos Campos, São Paulo (state)": 2,
+    "Marinha Grande, Leiria District": 1,
+    "Osasco, São Paulo (state)": 3,
+    "Maceió, Alagoas": 3,
+    "Parnaíba, Piauí": 1,
+    "Praia Grande, São Paulo (state)": 1,
+    "Porto Alegre, Rio Grande do Sul": 2,
+    "Gravatá, Pernambuco": 1,
+    "Campo Grande, Mato Grosso do Sul": 2,
+    "Parnamirim, Rio Grande do Norte": 2,
+    "João Pessoa, Paraíba": 5,
+    "Inhuporanga, Ceará": 1,
+    "Teresina, Piauí": 5,
+    "Recife, Pernambuco": 4,
+    "Ourilândia do Norte, Pará": 1,
+    "Caruaru, Pernambuco": 2,
+    "Guarujá, São Paulo (state)": 1,
+    "Ibiá, Minas Gerais": 1,
+    "Santos, São Paulo (state)": 2,
+    "Natal, Rio Grande do Norte": 2,
+    "Salvador, Bahia": 5,
+    "São João de Meriti, Rio de Janeiro (state)": 2,
+    "Cascavel, Paraná": 1,
+    "Goiânia, Goiás": 3,
+    "Fortaleza, Ceará": 4,
+    "Passira, Pernambuco": 1,
+    "Alagoinha, Paraíba": 1,
+    "Taquaritinga do Norte, Pernambuco": 1,
+    "Itararé, São Paulo (state)": 1,
+    "Florianópolis, Santa Catarina": 2,
+    "Campina Grande, Paraíba": 3,
+    "Cametá, Pará": 1,
+    "Joinville, Santa Catarina": 1,
+    "Caucaia, Ceará": 2,
+    "Belo Horizonte, Minas Gerais": 2,
+    "Curuá, Pará": 1,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 2,
+    "Belém, Pará": 3
+   }
+  },
+  "online": {}
  }
 }
