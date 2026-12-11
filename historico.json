@@ -172931,15 +172931,15 @@
    },
    "htexto01-2026-10-21": {
     "reach": 1119,
-    "views": 2315,
+    "views": 2316,
     "likes": 67,
     "comments": 2,
     "saved": 5,
     "shares": 2,
     "total_interactions": 80,
-    "ig_reels_avg_watch_time": 17141,
+    "ig_reels_avg_watch_time": 17127,
     "reels_skip_rate": 51.8,
-    "ig_reels_video_view_total_time": 20689568
+    "ig_reels_video_view_total_time": 20690583
    },
    "ora-story-noite-2026-10-21": {
     "reach": 11,
@@ -173330,16 +173330,16 @@
     "profile_visits": 0
    },
    "htexto14-2026-10-24": {
-    "reach": 4058,
-    "views": 9821,
-    "likes": 261,
+    "reach": 4061,
+    "views": 9846,
+    "likes": 262,
     "comments": 50,
     "saved": 16,
     "shares": 4,
-    "total_interactions": 336,
-    "ig_reels_avg_watch_time": 23416,
-    "reels_skip_rate": 37.8,
-    "ig_reels_video_view_total_time": 99495182
+    "total_interactions": 337,
+    "ig_reels_avg_watch_time": 23448,
+    "reels_skip_rate": 37.9,
+    "ig_reels_video_view_total_time": 99841621
    },
    "vmsg2026-10-24": {
     "reach": 137,
@@ -176462,6 +176462,169 @@
     }
    }
   },
-  "em": "2026-12-10T11:30-03:00"
+  "em": "2026-12-10T23:30-03:00",
+  "conta": {
+   "reach": 7,
+   "views": 14,
+   "accounts_engaged": 1,
+   "total_interactions": 1,
+   "profile_views": 0,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 0,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {
+    "NON_FOLLOWER": 7
+   },
+   "views:follow_type": {
+    "NON_FOLLOWER": 14
+   },
+   "views:media_product_type": {
+    "REEL": 14
+   },
+   "total_interactions:media_product_type": {
+    "REEL": 1
+   },
+   "likes:media_product_type": {
+    "REEL": 1
+   },
+   "saves:media_product_type": {},
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {
+    "REEL": 7
+   },
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 21,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 17,
+    "65+": 54
+   },
+   "follower_demographics:gender": {
+    "F": 75,
+    "M": 36,
+    "U": 41
+   },
+   "follower_demographics:city": {
+    "São Paulo, São Paulo (state)": 7,
+    "Araranguá, Santa Catarina": 1,
+    "Anápolis, Goiás": 1,
+    "São Luís, Maranhão": 3,
+    "São Bento, Paraíba": 1,
+    "Rio de Janeiro, Rio de Janeiro (state)": 11,
+    "Maranguape, Ceará": 1,
+    "Jundiaí, São Paulo (state)": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Maceió, Alagoas": 2,
+    "Parnaíba, Piauí": 1,
+    "Maracanaú, Ceará": 2,
+    "Vila Velha, Espírito Santo": 2,
+    "Vigia, Pará": 1,
+    "Duque de Caxias, Rio de Janeiro (state)": 2,
+    "Teresina, Piauí": 2,
+    "Guará, Federal District": 1,
+    "São Luís de Montes Belos, Goiás": 1,
+    "Guarulhos, São Paulo (state)": 1,
+    "Maracajá, Pará": 1,
+    "Piracicaba, São Paulo (state)": 1,
+    "Betim, Minas Gerais": 2,
+    "Salvador, Bahia": 6,
+    "Osvaldo Cruz, São Paulo (state)": 1,
+    "Divino, Minas Gerais": 2,
+    "Fortaleza, Ceará": 4,
+    "Manaus, Amazonas": 1,
+    "Arapoti, Paraná": 1,
+    "Nova Iguaçu, Rio de Janeiro (state)": 1,
+    "Lavras, Minas Gerais": 1,
+    "Canaã, Ceará": 1,
+    "Guapimirim, Rio de Janeiro (state)": 1,
+    "Lagoa Seca, Paraíba": 1,
+    "Espírito Santo, Rio Grande do Norte": 1,
+    "Ibirité, Minas Gerais": 1,
+    "Diadema, São Paulo (state)": 1,
+    "Sobral, Ceará": 1,
+    "Rio Verde, Goiás": 1,
+    "Belo Horizonte, Minas Gerais": 5,
+    "São José do Rio Prêto, São Paulo (state)": 1,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 1,
+    "Jardinópolis, São Paulo (state)": 1,
+    "Sumaré, São Paulo (state)": 1,
+    "Simão Dias, Sergipe": 1,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   },
+   "engaged_audience_demographics:age": {
+    "13-17": 0,
+    "18-24": 5,
+    "25-34": 15,
+    "35-44": 21,
+    "45-54": 26,
+    "55-64": 15,
+    "65+": 48
+   },
+   "engaged_audience_demographics:gender": {
+    "F": 56,
+    "M": 32,
+    "U": 42
+   },
+   "engaged_audience_demographics:city": {
+    "Santos Dumont, Minas Gerais": 1,
+    "São Miguel de Taipu, Paraíba": 1,
+    "São Paulo, São Paulo (state)": 4,
+    "Barra Velha, Santa Catarina": 1,
+    "Birigui, São Paulo (state)": 1,
+    "Rio de Janeiro, Rio de Janeiro (state)": 4,
+    "São José dos Campos, São Paulo (state)": 2,
+    "Osasco, São Paulo (state)": 1,
+    "Santo Antônio do Monte, Minas Gerais": 1,
+    "Maceió, Alagoas": 1,
+    "Porto Alegre, Rio Grande do Sul": 2,
+    "Itapetininga, São Paulo (state)": 1,
+    "Duque de Caxias, Rio de Janeiro (state)": 1,
+    "Timóteo, Minas Gerais": 1,
+    "João Pessoa, Paraíba": 3,
+    "Inhuporanga, Ceará": 1,
+    "Teresina, Piauí": 3,
+    "Deerfield Beach, Florida": 1,
+    "Rio do Sul, Santa Catarina": 1,
+    "Recife, Pernambuco": 2,
+    "Redenção, Pará": 1,
+    "Brasília, Federal District": 1,
+    "Horizonte, Ceará": 2,
+    "Caruaru, Pernambuco": 2,
+    "Guarulhos, São Paulo (state)": 1,
+    "Salvador, Bahia": 2,
+    "Rubiataba, Goiás": 1,
+    "Rio Paranaíba, Minas Gerais": 1,
+    "Pôrto Real do Colégio, Alagoas": 1,
+    "Capanema, Pará": 1,
+    "Cascavel, Paraná": 1,
+    "Fortaleza, Ceará": 2,
+    "Alagoinha, Paraíba": 1,
+    "Taquaritinga do Norte, Pernambuco": 1,
+    "Itararé, São Paulo (state)": 2,
+    "Lagoa Seca, Paraíba": 1,
+    "Loures, Lisbon District": 1,
+    "Campina Grande, Paraíba": 2,
+    "Florianópolis, Santa Catarina": 2,
+    "Juripiranga, Paraíba": 1,
+    "Cametá, Pará": 1,
+    "Serra, Espírito Santo": 1,
+    "Sobreda, Setúbal District": 1,
+    "São José de Princesa, Paraíba": 1,
+    "Belém, Pará": 3
+   }
+  },
+  "online": {}
  }
 }
