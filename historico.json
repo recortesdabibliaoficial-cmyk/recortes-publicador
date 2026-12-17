@@ -200010,11 +200010,11 @@
    "htexto03-2026-10-23": {
     "reach": 2363,
     "views": 4692,
-    "likes": 137,
+    "likes": 136,
     "comments": 6,
     "saved": 11,
     "shares": 31,
-    "total_interactions": 195,
+    "total_interactions": 194,
     "ig_reels_avg_watch_time": 16256,
     "reels_skip_rate": 49.1,
     "ig_reels_video_view_total_time": 40559934
@@ -200102,16 +200102,16 @@
     "profile_visits": 0
    },
    "htexto14-2026-10-24": {
-    "reach": 4089,
-    "views": 9900,
+    "reach": 4095,
+    "views": 9918,
     "likes": 262,
     "comments": 50,
     "saved": 16,
     "shares": 4,
     "total_interactions": 337,
-    "ig_reels_avg_watch_time": 23402,
+    "ig_reels_avg_watch_time": 23400,
     "reels_skip_rate": 37.9,
-    "ig_reels_video_view_total_time": 100280974
+    "ig_reels_video_view_total_time": 100433014
    },
    "vmsg2026-10-24": {
     "reach": 137,
@@ -201450,15 +201450,15 @@
    },
    "lh-2026-11-01-1000": {
     "reach": 5679,
-    "views": 14671,
+    "views": 14682,
     "likes": 138,
     "comments": 5,
     "saved": 15,
     "shares": 6,
     "total_interactions": 183,
-    "ig_reels_avg_watch_time": 21946,
+    "ig_reels_avg_watch_time": 22041,
     "reels_skip_rate": 28.2,
-    "ig_reels_video_view_total_time": 142062929
+    "ig_reels_video_view_total_time": 142741055
    },
    "lc2-2026-11-04-20": {
     "reach": 4,
@@ -203234,6 +203234,104 @@
     }
    }
   },
-  "em": "2026-12-16T11:30-03:00"
+  "em": "2026-12-16T23:30-03:00",
+  "conta": {
+   "reach": 8,
+   "views": 17,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "profile_views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 0,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {
+    "NON_FOLLOWER": 8
+   },
+   "views:follow_type": {
+    "NON_FOLLOWER": 17
+   },
+   "views:media_product_type": {
+    "REEL": 17
+   },
+   "total_interactions:media_product_type": {},
+   "likes:media_product_type": {},
+   "saves:media_product_type": {},
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {
+    "REEL": 8
+   },
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 21,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 17,
+    "65+": 54
+   },
+   "follower_demographics:gender": {
+    "F": 75,
+    "M": 36,
+    "U": 41
+   },
+   "follower_demographics:city": {
+    "São Paulo, São Paulo (state)": 8,
+    "São Luís, Maranhão": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 13,
+    "São José dos Campos, São Paulo (state)": 1,
+    "Maranguape, Ceará": 1,
+    "São João do Paraíso, Maranhão": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Maceió, Alagoas": 2,
+    "Parnaíba, Piauí": 1,
+    "Maracanaú, Ceará": 2,
+    "Vila Velha, Espírito Santo": 2,
+    "Duque de Caxias, Rio de Janeiro (state)": 1,
+    "Lorena, São Paulo (state)": 1,
+    "Uberaba, Minas Gerais": 1,
+    "Teresina, Piauí": 2,
+    "Jales, São Paulo (state)": 1,
+    "Valinhos, São Paulo (state)": 1,
+    "Guará, Federal District": 1,
+    "Sorocaba, São Paulo (state)": 2,
+    "Piracicaba, São Paulo (state)": 1,
+    "Remígio, Paraíba": 1,
+    "Parauapebas, Pará": 1,
+    "Betim, Minas Gerais": 2,
+    "Paracatu, Minas Gerais": 1,
+    "Salvador, Bahia": 6,
+    "Osvaldo Cruz, São Paulo (state)": 1,
+    "Divino, Minas Gerais": 2,
+    "Fortaleza, Ceará": 4,
+    "Manaus, Amazonas": 1,
+    "Nova Iguaçu, Rio de Janeiro (state)": 1,
+    "Aracaju, Sergipe": 1,
+    "Cambé, Paraná": 1,
+    "Guapimirim, Rio de Janeiro (state)": 1,
+    "Vera Mendes, Piauí": 1,
+    "Jacobina, Bahia": 1,
+    "Diadema, São Paulo (state)": 1,
+    "Belo Horizonte, Minas Gerais": 5,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 1,
+    "Curitiba, Paraná": 1,
+    "Tucano, Bahia": 1,
+    "Simão Dias, Sergipe": 1,
+    "Cocal do Sul, Santa Catarina": 1,
+    "Santa Rita, Paraíba": 1,
+    "Sumaré, São Paulo (state)": 1,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   }
+  },
+  "online": {}
  }
 }
