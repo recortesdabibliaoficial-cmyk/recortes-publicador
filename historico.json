@@ -217826,16 +217826,16 @@
     "profile_visits": 0
    },
    "htexto14-2026-10-24": {
-    "reach": 4122,
-    "views": 9986,
-    "likes": 263,
+    "reach": 4132,
+    "views": 10007,
+    "likes": 264,
     "comments": 50,
-    "saved": 16,
+    "saved": 17,
     "shares": 4,
-    "total_interactions": 338,
-    "ig_reels_avg_watch_time": 23358,
+    "total_interactions": 341,
+    "ig_reels_avg_watch_time": 23347,
     "reels_skip_rate": 38,
-    "ig_reels_video_view_total_time": 100980453
+    "ig_reels_video_view_total_time": 101164965
    },
    "vmsg2026-10-24": {
     "reach": 137,
@@ -219173,16 +219173,16 @@
     }
    },
    "lh-2026-11-01-1000": {
-    "reach": 5688,
-    "views": 14697,
+    "reach": 5692,
+    "views": 14699,
     "likes": 138,
     "comments": 5,
     "saved": 15,
     "shares": 6,
     "total_interactions": 183,
-    "ig_reels_avg_watch_time": 22051,
+    "ig_reels_avg_watch_time": 22045,
     "reels_skip_rate": 28.3,
-    "ig_reels_video_view_total_time": 143051319
+    "ig_reels_video_view_total_time": 143052904
    },
    "lc2-2026-11-04-20": {
     "reach": 4,
@@ -220958,6 +220958,110 @@
     }
    }
   },
-  "em": "2026-12-20T11:30-03:00"
+  "em": "2026-12-20T23:30-03:00",
+  "conta": {
+   "reach": 11,
+   "views": 17,
+   "accounts_engaged": 1,
+   "total_interactions": 2,
+   "profile_views": 0,
+   "likes": 1,
+   "comments": 0,
+   "saves": 1,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 1,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {
+    "NON_FOLLOWER": 11
+   },
+   "views:follow_type": {
+    "NON_FOLLOWER": 17
+   },
+   "views:media_product_type": {
+    "REEL": 17
+   },
+   "total_interactions:media_product_type": {
+    "REEL": 2
+   },
+   "likes:media_product_type": {
+    "REEL": 1
+   },
+   "saves:media_product_type": {
+    "REEL": 1
+   },
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {
+    "REEL": 11
+   },
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 21,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 16,
+    "65+": 55
+   },
+   "follower_demographics:gender": {
+    "F": 75,
+    "M": 35,
+    "U": 42
+   },
+   "follower_demographics:city": {
+    "Claver, Caraga": 1,
+    "São Paulo, São Paulo (state)": 8,
+    "Anápolis, Goiás": 1,
+    "São Luís, Maranhão": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 13,
+    "Peruíbe, São Paulo (state)": 1,
+    "Ivoti, Rio Grande do Sul": 1,
+    "Araxá, Minas Gerais": 1,
+    "Jundiaí, São Paulo (state)": 1,
+    "São João do Paraíso, Maranhão": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Santo Antônio do Monte, Minas Gerais": 1,
+    "Maceió, Alagoas": 2,
+    "Maracanaú, Ceará": 2,
+    "Vila Velha, Espírito Santo": 2,
+    "Uberaba, Minas Gerais": 1,
+    "Teresina, Piauí": 2,
+    "Recife, Pernambuco": 1,
+    "Guarulhos, São Paulo (state)": 1,
+    "Sorocaba, São Paulo (state)": 1,
+    "Pedregulho, São Paulo (state)": 1,
+    "Betim, Minas Gerais": 2,
+    "Salvador, Bahia": 6,
+    "Sinop, Mato Grosso": 1,
+    "São João de Meriti, Rio de Janeiro (state)": 1,
+    "São Sebastião da Grama, São Paulo (state)": 1,
+    "Osvaldo Cruz, São Paulo (state)": 1,
+    "Divino, Minas Gerais": 2,
+    "Fortaleza, Ceará": 4,
+    "Guararema, São Paulo (state)": 1,
+    "Nova Iguaçu, Rio de Janeiro (state)": 1,
+    "Canaã, Ceará": 1,
+    "Aracaju, Sergipe": 1,
+    "Vera Mendes, Piauí": 1,
+    "Espírito Santo, Rio Grande do Norte": 1,
+    "Matutina, Minas Gerais": 1,
+    "Ibirité, Minas Gerais": 1,
+    "Belo Horizonte, Minas Gerais": 5,
+    "São José do Rio Prêto, São Paulo (state)": 1,
+    "Tucano, Bahia": 1,
+    "Curitiba, Paraná": 1,
+    "Jardinópolis, São Paulo (state)": 1,
+    "Cocal do Sul, Santa Catarina": 1,
+    "Simão Dias, Sergipe": 1,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   }
+  },
+  "online": {}
  }
 }
