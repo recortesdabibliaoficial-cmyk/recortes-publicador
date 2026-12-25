@@ -236214,9 +236214,9 @@
     "saved": 1,
     "shares": 0,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 0,
+    "ig_reels_avg_watch_time": 8528,
     "reels_skip_rate": 53.9,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_video_view_total_time": 1168412
    },
    "ora-story-noite-2026-10-28": {
     "reach": 7,
@@ -236269,7 +236269,7 @@
     }
    },
    "m-lava-pes-2026-10-29": {
-    "reach": 0,
+    "reach": 1885,
     "views": 3988,
     "likes": 134,
     "comments": 8,
@@ -236277,7 +236277,7 @@
     "shares": 6,
     "total_interactions": 156,
     "ig_reels_avg_watch_time": 17223,
-    "reels_skip_rate": 0,
+    "reels_skip_rate": 42.3,
     "ig_reels_video_view_total_time": 34257890
    },
    "ls-2026-10-29-1700": {
@@ -236336,7 +236336,7 @@
     }
    },
    "lc2-2026-10-30-09": {
-    "reach": 0,
+    "reach": 9,
     "views": 25,
     "likes": 1,
     "comments": 0,
@@ -236381,9 +236381,9 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 0,
+    "ig_reels_avg_watch_time": 11011,
     "reels_skip_rate": 63.9,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_video_view_total_time": 3072161
    },
    "ls-2026-10-30-1700": {
     "reach": 7,
@@ -236482,9 +236482,9 @@
     "saved": 1,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 0,
+    "ig_reels_avg_watch_time": 9670,
     "reels_skip_rate": 52.4,
-    "ig_reels_video_view_total_time": 0
+    "ig_reels_video_view_total_time": 2059769
    },
    "lh-2026-10-30-1200": {
     "reach": 228,
@@ -236706,7 +236706,7 @@
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
+    "total_interactions": 10,
     "ig_reels_avg_watch_time": 7084,
     "reels_skip_rate": 69.2,
     "ig_reels_video_view_total_time": 1339005
@@ -238684,6 +238684,96 @@
     }
    }
   },
-  "em": "2026-12-24T11:35-03:00"
+  "em": "2026-12-24T23:31-03:00",
+  "conta": {
+   "reach": 0,
+   "views": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "profile_views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 0,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {},
+   "views:follow_type": {},
+   "views:media_product_type": {},
+   "total_interactions:media_product_type": {},
+   "likes:media_product_type": {},
+   "saves:media_product_type": {},
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {},
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 21,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 16,
+    "65+": 55
+   },
+   "follower_demographics:gender": {
+    "F": 75,
+    "M": 35,
+    "U": 42
+   },
+   "follower_demographics:city": {
+    "Nazaré, Bahia": 1,
+    "Claver, Caraga": 1,
+    "São Paulo, São Paulo (state)": 8,
+    "São Luís, Maranhão": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 13,
+    "Peruíbe, São Paulo (state)": 1,
+    "Juazeiro do Norte, Ceará": 1,
+    "São João do Paraíso, Maranhão": 1,
+    "Itabirito, Minas Gerais": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Maceió, Alagoas": 2,
+    "Maracanaú, Ceará": 2,
+    "Vila Velha, Espírito Santo": 2,
+    "Duque de Caxias, Rio de Janeiro (state)": 1,
+    "Guaraci, São Paulo (state)": 1,
+    "Teresina, Piauí": 2,
+    "Jales, São Paulo (state)": 1,
+    "Maracajá, Pará": 1,
+    "Afonso Cláudio, Espírito Santo": 1,
+    "Betim, Minas Gerais": 2,
+    "Paracatu, Minas Gerais": 1,
+    "Salvador, Bahia": 6,
+    "Sinop, Mato Grosso": 1,
+    "São João de Meriti, Rio de Janeiro (state)": 1,
+    "Osvaldo Cruz, São Paulo (state)": 1,
+    "Itaparica, Bahia": 1,
+    "Goiânia, Goiás": 1,
+    "Fortaleza, Ceará": 4,
+    "Manaus, Amazonas": 1,
+    "Guararema, São Paulo (state)": 1,
+    "Nova Iguaçu, Rio de Janeiro (state)": 1,
+    "Lavras, Minas Gerais": 1,
+    "Alagoinha, Paraíba": 1,
+    "Guapimirim, Rio de Janeiro (state)": 1,
+    "Vera Mendes, Piauí": 1,
+    "Lagoa Seca, Paraíba": 1,
+    "Colares, Pará": 1,
+    "Ibirité, Minas Gerais": 1,
+    "Sobral, Ceará": 1,
+    "Belo Horizonte, Minas Gerais": 5,
+    "São José do Rio Prêto, São Paulo (state)": 1,
+    "Barra Mansa, Rio de Janeiro (state)": 1,
+    "Jardinópolis, São Paulo (state)": 1,
+    "Sumaré, São Paulo (state)": 1,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   }
+  },
+  "online": {}
  }
 }
