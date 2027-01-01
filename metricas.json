@@ -323,6 +323,10 @@
   {
    "dia": "2026-12-31",
    "n": 152
+  },
+  {
+   "dia": "2027-01-01",
+   "n": 152
   }
  ],
  "mc-carrossel01": {
@@ -357,7 +361,7 @@
   "total_interactions": 0,
   "lido_em": "2026-10-13T16:35:25.132190+00:00"
  },
- "_em": "2026-12-31T14:35:48.824953+00:00",
+ "_em": "2027-01-01T02:30:48.422289+00:00",
  "mc-carrossel03": {
   "reach": 14,
   "views": 25,
@@ -617,7 +621,7 @@
   "ig_reels_video_view_total_time": 439573,
   "lido_em": "2026-10-21T15:48:35.817023+00:00"
  },
- "_fechado": "2026-12-30",
+ "_fechado": "2026-12-31",
  "ora-manha-2026-10-16": {
   "reach": 8,
   "views": 11,
@@ -4260,7 +4264,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "pensar2026-11-02": {
   "reach": 8,
@@ -4316,7 +4320,7 @@
   "ig_reels_avg_watch_time": 7084,
   "reels_skip_rate": 69.2,
   "ig_reels_video_view_total_time": 1339005,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-02-1200": {
   "reach": 673,
@@ -4329,7 +4333,7 @@
   "ig_reels_avg_watch_time": 13263,
   "reels_skip_rate": 46.6,
   "ig_reels_video_view_total_time": 9244988,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc2-2026-11-02-20": {
   "reach": 9,
@@ -4341,7 +4345,7 @@
   "total_interactions": 1,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-03": {
   "reach": 6,
@@ -4368,7 +4372,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "vsabia2026-11-03": {
   "reach": 5,
@@ -4423,7 +4427,7 @@
   "ig_reels_avg_watch_time": 8531,
   "reels_skip_rate": 67.7,
   "ig_reels_video_view_total_time": 1424781,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-01-1900": {
   "reach": 168,
@@ -4436,7 +4440,7 @@
   "ig_reels_avg_watch_time": 10177,
   "reels_skip_rate": 58.6,
   "ig_reels_video_view_total_time": 1791322,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc2-2026-11-03-20": {
   "reach": 7,
@@ -4448,7 +4452,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-04": {
   "reach": 17,
@@ -4474,7 +4478,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "pensar2026-11-04": {
   "reach": 17,
@@ -4531,7 +4535,7 @@
   "ig_reels_avg_watch_time": 22039,
   "reels_skip_rate": 28.3,
   "ig_reels_video_view_total_time": 143059242,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc2-2026-11-04-20": {
   "reach": 4,
@@ -4543,7 +4547,7 @@
   "total_interactions": 1,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-05": {
   "reach": 10,
@@ -4599,7 +4603,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-02-1700": {
   "reach": 183,
@@ -4612,7 +4616,7 @@
   "ig_reels_avg_watch_time": 12812,
   "reels_skip_rate": 51.3,
   "ig_reels_video_view_total_time": 2447268,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-02-1900": {
   "reach": 173,
@@ -4625,7 +4629,7 @@
   "ig_reels_avg_watch_time": 9823,
   "reels_skip_rate": 46.1,
   "ig_reels_video_view_total_time": 1758374,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-noite-2026-11-05": {
   "reach": 7,
@@ -4650,7 +4654,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-06": {
   "reach": 8,
@@ -4719,7 +4723,7 @@
   "ig_reels_avg_watch_time": 13161,
   "reels_skip_rate": 57.6,
   "ig_reels_video_view_total_time": 2276893,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-10-31-1200": {
   "reach": 189,
@@ -4732,7 +4736,7 @@
   "ig_reels_avg_watch_time": 9590,
   "reels_skip_rate": 57.1,
   "ig_reels_video_view_total_time": 1918104,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc2-2026-11-06-20": {
   "reach": 6,
@@ -4744,7 +4748,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-07": {
   "reach": 6,
@@ -4814,7 +4818,7 @@
   "ig_reels_avg_watch_time": 8561,
   "reels_skip_rate": 64.6,
   "ig_reels_video_view_total_time": 1558191,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-10-31-1900": {
   "reach": 159,
@@ -4827,7 +4831,7 @@
   "ig_reels_avg_watch_time": 10647,
   "reels_skip_rate": 63,
   "ig_reels_video_view_total_time": 1746247,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc2-2026-11-07-20": {
   "reach": 10,
@@ -4839,7 +4843,7 @@
   "total_interactions": 1,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-08": {
   "reach": 13,
@@ -4867,7 +4871,7 @@
   "ig_reels_avg_watch_time": 11989,
   "reels_skip_rate": 51.1,
   "ig_reels_video_view_total_time": 3309074,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "pensar2026-11-08": {
   "reach": 11,
@@ -4983,7 +4987,7 @@
   "ig_reels_avg_watch_time": 6711,
   "reels_skip_rate": 58.7,
   "ig_reels_video_view_total_time": 1127597,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc2-2026-11-08-20": {
   "reach": 8,
@@ -4995,7 +4999,7 @@
   "total_interactions": 1,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-09": {
   "reach": 6,
@@ -5060,7 +5064,7 @@
   "ig_reels_avg_watch_time": 11565,
   "reels_skip_rate": 51.2,
   "ig_reels_video_view_total_time": 2370889,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-09-1700": {
   "reach": 169,
@@ -5073,7 +5077,7 @@
   "ig_reels_avg_watch_time": 11676,
   "reels_skip_rate": 45.8,
   "ig_reels_video_view_total_time": 1973314,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc3-2026-11-09-20": {
   "reach": 5,
@@ -5152,7 +5156,7 @@
   "ig_reels_avg_watch_time": 8587,
   "reels_skip_rate": 50.8,
   "ig_reels_video_view_total_time": 1580125,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-10-1700": {
   "reach": 161,
@@ -5165,7 +5169,7 @@
   "ig_reels_avg_watch_time": 9957,
   "reels_skip_rate": 53.7,
   "ig_reels_video_view_total_time": 1633006,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc3-2026-11-10-20": {
   "reach": 5,
@@ -5215,7 +5219,7 @@
   "ig_reels_avg_watch_time": 8089,
   "reels_skip_rate": 53,
   "ig_reels_video_view_total_time": 1092077,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ls4-2026-11-11-jesus-e-a-mae-na-cruz": {
   "reach": 13,
@@ -5240,7 +5244,7 @@
   "saved": 1,
   "shares": 0,
   "total_interactions": 12,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-noite-2026-11-11": {
   "reach": 11,
@@ -5325,7 +5329,7 @@
   "ig_reels_avg_watch_time": 10875,
   "reels_skip_rate": 50.4,
   "ig_reels_video_view_total_time": 1294168,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-12-1700": {
   "reach": 121,
@@ -5338,7 +5342,7 @@
   "ig_reels_avg_watch_time": 8743,
   "reels_skip_rate": 53.5,
   "ig_reels_video_view_total_time": 1119226,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc3-2026-11-12-20": {
   "reach": 3,
@@ -5422,7 +5426,7 @@
   "ig_reels_avg_watch_time": 8751,
   "reels_skip_rate": 41.5,
   "ig_reels_video_view_total_time": 1085190,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-13-1700": {
   "reach": 129,
@@ -5435,7 +5439,7 @@
   "ig_reels_avg_watch_time": 16520,
   "reels_skip_rate": 31.6,
   "ig_reels_video_view_total_time": 2279810,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc3-2026-11-13-20": {
   "reach": 5,
@@ -5519,7 +5523,7 @@
   "ig_reels_avg_watch_time": 11068,
   "reels_skip_rate": 53.2,
   "ig_reels_video_view_total_time": 1560609,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-14-1700": {
   "reach": 114,
@@ -5532,7 +5536,7 @@
   "ig_reels_avg_watch_time": 9068,
   "reels_skip_rate": 49.2,
   "ig_reels_video_view_total_time": 1106365,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc3-2026-11-14-20": {
   "reach": 5,
@@ -5616,7 +5620,7 @@
   "ig_reels_avg_watch_time": 7949,
   "reels_skip_rate": 59.5,
   "ig_reels_video_view_total_time": 890349,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-15-1700": {
   "reach": 104,
@@ -5629,7 +5633,7 @@
   "ig_reels_avg_watch_time": 9981,
   "reels_skip_rate": 42.1,
   "ig_reels_video_view_total_time": 1068041,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc3-2026-11-15-20": {
   "reach": 6,
@@ -5714,7 +5718,7 @@
   "ig_reels_avg_watch_time": 11003,
   "reels_skip_rate": 46.8,
   "ig_reels_video_view_total_time": 1397393,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-16-1700": {
   "reach": 131,
@@ -5727,7 +5731,7 @@
   "ig_reels_avg_watch_time": 14811,
   "reels_skip_rate": 45.6,
   "ig_reels_video_view_total_time": 2044030,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc4-2026-11-16-20": {
   "reach": 6,
@@ -5739,7 +5743,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-17": {
   "reach": 9,
@@ -5809,7 +5813,7 @@
   "ig_reels_avg_watch_time": 11552,
   "reels_skip_rate": 46.2,
   "ig_reels_video_view_total_time": 1536503,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-17-1700": {
   "reach": 113,
@@ -5822,7 +5826,7 @@
   "ig_reels_avg_watch_time": 19559,
   "reels_skip_rate": 41.5,
   "ig_reels_video_view_total_time": 2425336,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc4-2026-11-17-20": {
   "reach": 6,
@@ -5834,7 +5838,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-18": {
   "reach": 9,
@@ -5904,7 +5908,7 @@
   "ig_reels_avg_watch_time": 10825,
   "reels_skip_rate": 44.1,
   "ig_reels_video_view_total_time": 1483041,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-18-1700": {
   "reach": 116,
@@ -5917,7 +5921,7 @@
   "ig_reels_avg_watch_time": 12309,
   "reels_skip_rate": 47.2,
   "ig_reels_video_view_total_time": 1550936,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc4-2026-11-18-20": {
   "reach": 7,
@@ -5929,7 +5933,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-19": {
   "reach": 12,
@@ -5999,7 +6003,7 @@
   "ig_reels_avg_watch_time": 13232,
   "reels_skip_rate": 42.9,
   "ig_reels_video_view_total_time": 1879010,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-19-1700": {
   "reach": 127,
@@ -6012,7 +6016,7 @@
   "ig_reels_avg_watch_time": 12502,
   "reels_skip_rate": 41.9,
   "ig_reels_video_view_total_time": 1612774,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc4-2026-11-19-20": {
   "reach": 7,
@@ -6024,7 +6028,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-20": {
   "reach": 5,
@@ -6085,7 +6089,7 @@
   "ig_reels_avg_watch_time": 9091,
   "reels_skip_rate": 52.8,
   "ig_reels_video_view_total_time": 1127397,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-20-1700": {
   "reach": 110,
@@ -6098,7 +6102,7 @@
   "ig_reels_avg_watch_time": 11443,
   "reels_skip_rate": 51.3,
   "ig_reels_video_view_total_time": 1373215,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc4-2026-11-20-20": {
   "reach": 11,
@@ -6110,7 +6114,7 @@
   "total_interactions": 2,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-21": {
   "reach": 0,
@@ -6168,7 +6172,7 @@
   "ig_reels_avg_watch_time": 11390,
   "reels_skip_rate": 42.5,
   "ig_reels_video_view_total_time": 1378238,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lh-2026-11-21-1700": {
   "reach": 126,
@@ -6181,7 +6185,7 @@
   "ig_reels_avg_watch_time": 6926,
   "reels_skip_rate": 58.3,
   "ig_reels_video_view_total_time": 921231,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "lc4-2026-11-21-20": {
   "reach": 8,
@@ -6193,7 +6197,7 @@
   "total_interactions": 0,
   "follows": 0,
   "profile_visits": 0,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-22": {
   "reach": 0,
@@ -6226,7 +6230,7 @@
   "ig_reels_avg_watch_time": 12026,
   "reels_skip_rate": 48.6,
   "ig_reels_video_view_total_time": 1683760,
-  "lido_em": "2026-12-31T02:30:50.794185+00:00"
+  "lido_em": "2027-01-01T02:30:48.422289+00:00"
  },
  "ora-story-manha-2026-11-23": {
   "reach": 6,
