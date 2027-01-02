@@ -274072,6 +274072,96 @@
     }
    }
   },
-  "em": "2027-01-01T11:35-03:00"
+  "em": "2027-01-01T23:30-03:00",
+  "conta": {
+   "reach": 0,
+   "views": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "profile_views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "replies": 0,
+   "reposts": 0,
+   "profile_links_taps": 0
+  },
+  "quebras": {
+   "reach:follow_type": {},
+   "views:follow_type": {},
+   "views:media_product_type": {},
+   "total_interactions:media_product_type": {},
+   "likes:media_product_type": {},
+   "saves:media_product_type": {},
+   "shares:media_product_type": {},
+   "comments:media_product_type": {},
+   "reach:media_product_type": {},
+   "follows_and_unfollows:follow_type": {}
+  },
+  "demografia": {
+   "follower_demographics:age": {
+    "13-17": 1,
+    "18-24": 6,
+    "25-34": 21,
+    "35-44": 30,
+    "45-54": 23,
+    "55-64": 16,
+    "65+": 55
+   },
+   "follower_demographics:gender": {
+    "F": 75,
+    "M": 35,
+    "U": 42
+   },
+   "follower_demographics:city": {
+    "Nazaré, Bahia": 1,
+    "São Paulo, São Paulo (state)": 9,
+    "São Luís, Maranhão": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 13,
+    "Maranguape, Ceará": 1,
+    "Jundiaí, São Paulo (state)": 1,
+    "Osasco, São Paulo (state)": 2,
+    "Cambuí, Minas Gerais": 1,
+    "Maceió, Alagoas": 2,
+    "Maracanaú, Ceará": 2,
+    "Vila Velha, Espírito Santo": 2,
+    "Duque de Caxias, Rio de Janeiro (state)": 1,
+    "Vigia, Pará": 1,
+    "Ceilândia, Federal District": 1,
+    "João Pessoa, Paraíba": 1,
+    "Lorena, São Paulo (state)": 1,
+    "Jandira, São Paulo (state)": 1,
+    "Teresina, Piauí": 2,
+    "Recife, Pernambuco": 1,
+    "Serranópolis, Goiás": 1,
+    "Guarulhos, São Paulo (state)": 1,
+    "Sorocaba, São Paulo (state)": 2,
+    "Betim, Minas Gerais": 2,
+    "Paracatu, Minas Gerais": 1,
+    "Salvador, Bahia": 6,
+    "Osvaldo Cruz, São Paulo (state)": 1,
+    "Goiânia, Goiás": 1,
+    "Divino, Minas Gerais": 2,
+    "Fortaleza, Ceará": 4,
+    "Felgueiras, Porto District": 1,
+    "Lavras, Minas Gerais": 1,
+    "Maioba, Maranhão": 1,
+    "Aracaju, Sergipe": 1,
+    "Lagoa Seca, Paraíba": 1,
+    "Campina Grande, Paraíba": 1,
+    "Jacobina, Bahia": 1,
+    "Santa Mariana, Paraná": 1,
+    "Sobral, Ceará": 1,
+    "Belo Horizonte, Minas Gerais": 5,
+    "São José do Rio Prêto, São Paulo (state)": 1,
+    "Curitiba, Paraná": 1,
+    "Tucano, Bahia": 1,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 1,
+    "Simão Dias, Sergipe": 1,
+    "São Gonçalo, Rio de Janeiro (state)": 2
+   }
+  },
+  "online": {}
  }
 }
